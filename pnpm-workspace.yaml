@@ -18,3 +18,4 @@ overrides:
   shell-quote: '>=1.9.0'
   tinypool@^1: ^2.1.1
   source-map-js@^1: ^1.2.2
+  cross-spawn@^7: ^7.1.2
