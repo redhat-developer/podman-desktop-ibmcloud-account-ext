@@ -268,8 +268,8 @@ importers:
         specifier: ^80.0.0
         version: 80.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(typescript@5.9.3)
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -1811,8 +1811,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -4101,7 +4101,7 @@ snapshots:
       bytes: 3.1.2
       eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       functional-red-black-tree: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       jsx-ast-utils-x: 0.1.0
       lodash.merge: 4.6.2
       minimatch: 11.0.9
@@ -4123,7 +4123,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
       find-up-simple: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -4328,7 +4328,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globalthis@1.0.4:
     dependencies:
